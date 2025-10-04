@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rent To own</title>
+    <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+    <header>
+        <h1>KeyGo</h1>
+        <input type="text" placeholder="Search by brand or model..." id="searchBar">
+    </header>
+    <div class="navbar">
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="RentToOwn.html">Rent to own</a>
+            <a href="services.html">Services</a>
+            <a href="Contact.html">Contact</a>
+        </div>
+    </div>
+    <section id="filter">
+        <h2>Filter</h2>
+        <label>Car Type:
+            <select>
+                <option value="">All</option>
+                <option value="sedan">Sedan</option>
+                <option value="suv">SUV</option>
+                <option value="hatchback">Hatchback</option>
+            </select>
+            </label>
+            <label>Fuel Type:
+            <select>
+                <option value="">All</option>
+                <option value="petrol">Petrol</option>
+                <option value="diesel">Diesel</option>
+                <option value="electric">Electric</option>
+            </select>
+            </label>
+            <label>Transmission:
+                <select>
+                    <option value="">All</option>
+                    <option value="automatic">Automatic</option>
+                    <option value="manual">Manual</option>
+                </select>
+            </label>
+        </section>
+        <section id="carGrid">
+            <div class="car-card">
+                <img src="images/1.jpg" alt="1">
+                <img src="images/2.jpg" alt="2">
+                <img src="images/3.jpg" alt="3">
+                <img src="images/4.jpg" alt="4">
+                <img src="images/5.jpg" alt="5">
+                <h3>Mazda 6</h3>
+                <p>Type: Sedan</p>
+                <p>Fuel: Petrol</p>
+                <p>Transmission: Automatic</p>
+                <p>Price: $250/week</p>
+                <button onclick="handleBooking()">Book Now</button>
+            </div>
+
+            <div class="car-card">
+                <img src="images/1.jpg" alt="1">
+                <img src="images/2.jpg" alt="2">
+                <img src="images/3.jpg" alt="3">
+                <img src="images/4.jpg" alt="4">
+                <img src="images/5.jpg" alt="5">
+                <h3>Mazda 6</h3>
+                <p>Type: Hatchback</p>
+                <p>Fuel: Petrol</p>
+                <p>Transmission: Manual</p>
+                <p>Price: $250/week</p>
+                <button onclick="handleBooking()">Book Now</button>
+            </div>
+            <div class="car-card">
+                <img src="images/1.jpg" alt="1">
+                <img src="images/2.jpg" alt="2">
+                <img src="images/3.jpg" alt="3">
+                <img src="images/4.jpg" alt="4">
+                <img src="images/5.jpg" alt="5">
+                <h3>Mazda 6</h3>
+                <p>Type: Sedan</p>
+                <p>Fuel: Petrol</p>
+                <p>Transmission: Automatic</p>
+                <p>Price: $250/week</p>
+                <button onclick="handleBooking()">Book Now</button>
+            </div>
+            <div class="car-card">
+                <img src="images/1.jpg" alt="1">
+                <img src="images/2.jpg" alt="2">
+                <img src="images/3.jpg" alt="3">
+                <img src="images/4.jpg" alt="4">
+                <img src="images/5.jpg" alt="5">
+                <h3>Mazda 6</h3>
+                <p>Type: Sedan</p>
+                <p>Fuel: Petrol</p>
+                <p>Transmission: Automatic</p>
+                <p>Price: $250/week</p>
+                <button onclick="handleBooking()">Book Now</button>
+            </div>
+        </section>
+</body>
+</html>

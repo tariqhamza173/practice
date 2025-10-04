@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Booking System</title>
+  <style>
+    
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #333;
+      padding: 10px 20px;
+    }
+
+    .navbar a {
+      color: white;
+      text-decoration: none;
+      padding: 8px 16px;
+    }
+
+    .navbar a:hover {
+      background-color: #575757;
+      border-radius: 4px;
+    }
+
+    .logo {
+      font-size: 20px;
+      font-weight: bold;
+      color: #fff;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 10px;
+    }
+   .booking-form {
+      background: white;
+      padding: 20px;
+      max-width: 400px;
+      margin: auto;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .booking-form h2 {
+      margin-bottom: 20px;
+    }
+
+    .booking-form label {
+      display: block;
+      margin-top: 10px;
+    }
+
+    .booking-form input, .booking-form select {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    .booking-form button {
+      margin-top: 20px;
+      padding: 10px;
+      width: 100%;
+      background-color: #28a745;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    .booking-form button:hover {
+      background-color: #218838;
+    }
+  </style>
+</head>
+<body>
+  <div class="navbar">
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="RentToOwn.html">Rent to own</a>
+            <a href="Services.html">Services</a>
+            <a href="Contact.html">Contact</a>
+        </div>
+    </div>
+  <div class="booking-form">
+    <h2>Book an Appointment</h2>
+    <form id="form">
+      <label for="name">Name:</label>
+      <input type="text" id="name" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" required>
+
+      <label for="date">Date:</label>
+      <input type="date" id="date" required>
+
+      <label for="time">Time:</label>
+      <input type="time" id="time" required>
+
+      <label for="model">Car Model:</label>
+      <input type="text" id="model" required>
+
+      <label for="make">Car Make:</label>
+      <input type="text" id="make" required>
+
+      <label for="year">Car Year:</label>
+      <input type="text" id="year" required>
+
+      <button type="submit">Book Now</button>
+    </form>
+    <p id="confirmation" style="color: green; margin-top: 10px;"></p>
+  </div>
+
+  <script>
+    const form = document.getElementById('form');
+    const confirmation = document.getElementById('confirmation');
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('name').value;
+      const date = document.getElementById('date').value;
+      const time = document.getElementById('time').value;
+      const model = document.getElementById('model').value;
+      const make = document.getElementById('make').value;
+      const year = document.getElementById('year').value;
+
+      confirmation.textContent = `Thanks, ${name}! Your booking for ${date} at ${time} is confirmed.`;
+      form.reset();
+    });
+  </script>
+</body>
+</html>
